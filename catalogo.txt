@@ -1,0 +1,28 @@
+<catalogo>
+
+<film titolo="C'era_una_volta_a_Hollywood">
+<genere>Drammatico</genere>
+<regista>Quentin_Tarantino</regista>
+<annoUscita>2019</annoUscita>
+</film>
+
+
+<film titolo="Aristogatti">
+<genere>Commedia</genere>
+<regista>Disney</regista>
+<annoUscita>1970</annoUscita>
+</film>
+
+<film titolo="Per_un_pugno_di_dollari">
+<genere>Western</genere>
+<regista>Sergio_Leone</regista>
+<annoUscita>1964</annoUscita>
+</film>
+
+<film titolo="Pulp_fiction">
+<genere>drammatico</genere>
+<regista>Quentin_Tarantino</regista>
+<annoUscita>1994</annoUscita>
+</film>
+
+</catalogo>
